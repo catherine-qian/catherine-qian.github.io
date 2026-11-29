@@ -1,26 +1,34 @@
-# main links links
+# Homepage sections, in the same order as the page content.
 main:
   - title: "About Me"
     url: "/#about-me"
 
-  # - title: "News"
-  #   url: "/#-news"
+  - title: "Recruitment"
+    url: "/#recruitment"
 
-  - title: "Research Experiences"
-    url: "/#-research-experiences"
+  - title: "News"
+    url: "/#news"
 
-  - title: "Publications"
-    url: "/#-publications"
+  - title: "Research Areas"
+    url: "/#research-areas"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Work Experience"
+    url: "/#work-experience"
 
+  - title: "Education"
+    url: "/#education"
+
+  - title: "Selected Publications"
+    url: "/#publications"
 
   - title: "Certifications and Awards"
-    url: "/#-certifications-and-awards"
+    url: "/#awards"
+
+  - title: "Teaching"
+    url: "/#teaching"
 
   - title: "Projects"
-    url: "/#-projects"
+    url: "/#projects"
 
   - title: "Reviewer"
-    url: "/#-reviewer"
+    url: "/#reviewer"

@@ -21,6 +21,8 @@ I am currently an Associate Professor at University of Science and Technology Be
 
 My research interest mainly focuses on audio-visual fusion, includes speech processing, speaker localization and tracking, active speaker detection, gesture synthesis, automatic speech recognition. I have published more than 30 papers at the top-tiered international AI journals/conferences such as TMM, TASLP, TII, ACM MM, ICRA ICASSP, INTERSPEECH.
 
+# Recruitment {#recruitment}
+
 🎉🎉 Our lab in USTB is actively looking for research assistants and postgraduate students. Please contact me at **qianxy@ustb.edu.cn** for more details. 开展**以深度学习为核心的语音信号处理、视觉+听觉多模态大模型、具身智能**研究，学生可以根据兴趣自由选择 
 
 <font color=red> 【课题组经费充足，科研氛围浓厚】</font>
@@ -45,7 +47,9 @@ My research interest mainly focuses on audio-visual fusion, includes speech proc
 
 <a href="博士招生说明.pdf" target="_blank">博士招生规则</a>
 
-🔥 News
+<span class='anchor' id='news'></span>
+
+# 🔥 News
 - 2026.10	Dr. Qian担任国际语音顶刊TASLP的副编辑Associate Editor(AE)
 - 2026.09 	入选中国电子学会青年托举人才
 - 2026.09 	one NCMMSC paper accepted!
@@ -60,7 +64,10 @@ My research interest mainly focuses on audio-visual fusion, includes speech proc
 - 2025.01   two TASLP paper accepted!
 
  
-# 📜 Research Area
+<span class='anchor' id='research-areas'></span>
+<span class='anchor' id='-research-area'></span>
+
+# 📜 Research Areas
 <font color=black> 多模态大模型及其应用：</font>
 <table style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
@@ -75,7 +82,10 @@ My research interest mainly focuses on audio-visual fusion, includes speech proc
   </tr>
 </table>
 
-# 💻 Work Experiences
+<span class='anchor' id='work-experience'></span>
+<span class='anchor' id='-work-experiences'></span>
+
+# 💻 Work Experience
 <!-- - *2025.03 - Present*  国家自然科学基金委-中国21世纪议程管理中心 -->
 - *2022.10 - Present*, Associate Professor, University of Science and Technology of Beijing (USTB), Beijing, China.
 - *2022.03 - 2022.09*, Visiting Scholar, Chinese University of Hong Kong (CUHKSZ), Shenzhen, China.
@@ -83,12 +93,17 @@ My research interest mainly focuses on audio-visual fusion, includes speech proc
 - *2017.04 - 2018.12*, Research Asistant, Fondazione Bruno Kessler (FBK), Trento, Italy.
 - *2014.06 - 2014.08*, Research Asistant, Heriot-Watt University (HWU), Edinburgh, United Kingdom.
 
-# 📖 Educations
+<span class='anchor' id='education'></span>
+<span class='anchor' id='-educations'></span>
+
+# 📖 Education
 - *2015.11 - 2019.11*, Ph.D. in Computer Scicence, Queen Mary, University of London (QMUL), London, U.K. 
 - *2014.08 - 2015.08*, M.Sc. in Signal Processing and Communications, University of Edinburgh (UoE), U.K.  (Distinction，卓越) 
 - *2012.09 - 2014.06*, B.Eng. in Electronics and Electrical Engineering, University of Edinburgh (UoE), U.K. (First Class Honors，一等荣誉) 
 - *2010.09 - 2012.06*, B.Eng. in Information Engineering, Nanjing University of Aeronautics and Astronautics (NUAA), Nanjing, China. (Top: 3%)
 
+
+<span class='anchor' id='publications'></span>
 
 # 📝 Selected Publications 
 
@@ -172,6 +187,8 @@ and Acoustic Speech](https://ieeexplore.ieee.org/document/10285477)， **TMM**, 
 - **Xinyuan Qian**, Alessio Brutti,  Maurizio Omologo, Andrea Cavallaro, [3D audio-visual speaker tracking with an adaptive particle filter](https://ieeexplore.ieee.org/abstract/document/7952686), **ICASSP**，2017.
 - Deepayan Bhowmik, Andrew Wallace, Robert Stewart, **Xinyuan Qian**, Greg Michaelson, [Profile driven dataflow optimisation of mean shift visual tracking](https://ieeexplore.ieee.org/document/7032066), **GlobalSIP**，2014.  -->
 
+<span class='anchor' id='awards'></span>
+
 # 🎖 Certifications and Awards
 - Outstanding Undergraduate Mentor，USTB, 2024
 - Best Student Paper Award, INTERSPEECH, 2024
@@ -184,9 +201,13 @@ and Acoustic Speech](https://ieeexplore.ieee.org/document/10285477)， **TMM**, 
 - Shanghai 801 scholarship, 2011
 - First-Class Scholarship Award, NUAA, Nanjing, China, 2010-2011
 
+<span class='anchor' id='teaching'></span>
+
 # 💬 Teaching 
 - 离散数学
 - 模式识别基础
+
+<span class='anchor' id='projects'></span>
 
 # 👔 Projects
 - Young Scientists Fund of the National Natural Science Foundation of China 国家自然科学基金青年项目 (PI), 2023
@@ -199,22 +220,11 @@ and Acoustic Speech](https://ieeexplore.ieee.org/document/10285477)， **TMM**, 
 - Huawei Research&Design Project, Shenzhen, China, 2022
 - Shenzhen Research Institute of Big Data Internal Project (SRIBD), Shenzhen, China, 2022
 
+<span class='anchor' id='reviewer'></span>
+
 # 💬 Reviewer
 - Reviewer of TASLP, TMM, Neural Networks, ICASSP, INTERSPEECH, SPL, ICPR
 
 
 
-<!-- Google Analytics -->
-<script async src="https://catherine-qian.github.io/"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'GA_MEASUREMENT_ID');
-</script>
-<!-- End Google Analytics -->
-
-
-
-
+{% include visitor-map.html %}

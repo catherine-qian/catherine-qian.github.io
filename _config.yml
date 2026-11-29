@@ -161,3 +161,9 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+# Visitor map: disabled until you obtain this site's own ClustrMaps widget ID.
+# Copy the value of d= from the provider's embed code, then set enabled: true.
+visitor_map:
+  enabled: false
+  clustrmaps_id: ""
