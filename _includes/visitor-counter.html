@@ -1,0 +1,9 @@
+{% if site.visitor_counter.enabled == true %}
+<li id="visitor-counter" data-hostname="{{ site.visitor_counter.hostname | escape }}" style="margin-top: 0.9em; padding-top: 0.7em; border-top: 1px solid #e5e5e5; white-space: normal;">
+  <div id="visitor-counter-status" aria-live="polite" style="color: #666;">访客统计加载中…</div>
+  <div id="busuanzi_container_site_uv" style="display: none;" title="X 为当前累计访客数，并非个人固定编号。由不蒜子提供统计。">
+    你是第 <strong id="busuanzi_value_site_uv" style="color: #0b5394;"></strong> 位访客
+    <small style="display: block; color: #777; font-size: 0.75em;">按当前累计访客数计 · 不蒜子统计</small>
+  </div>
+</li>
+{% endif %}

@@ -162,8 +162,12 @@ compress_html:
   ignore:
     envs: development
 
-# Visitor map: disabled until you obtain this site's own ClustrMaps widget ID.
-# Copy the value of d= from the provider's embed code, then set enabled: true.
+# MapMyVisitors widget supplied by the site owner.
 visitor_map:
-  enabled: false
-  clustrmaps_id: ""
+  enabled: true
+  mapmyvisitors_id: "2IMzz90NUzGxjVLJ385PGzeVLOoAvDNxc7El0ESQzbw"
+
+# Public cumulative visitor counter. Only loaded on the production hostname.
+visitor_counter:
+  enabled: true
+  hostname: "catherine-qian.github.io"

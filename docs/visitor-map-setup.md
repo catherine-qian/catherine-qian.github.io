@@ -1,34 +1,19 @@
-# 访问统计与地图接入
+# 访问地图与访客计数
 
-当前状态：接入口已准备，但默认关闭，尚未开始统计。未配置时不显示空地图，不发送 ClustrMaps 请求。
+已使用站点所有者提供的 MapMyVisitors 嵌入代码启用地图。
 
-## 启用
+- 地图位于主页底部 Reviewer 栏目之后，标题为 Visitors Around the World。
+- `_config.yml` 的 `visitor_map.enabled` 控制地图开关，`mapmyvisitors_id` 为当前网站专属 ID。
+- `_includes/visitor-map.html` 使用 HTTPS 加载 MapMyVisitors 的官方组件。
+- Google Scholar 下方的“你是第 X 位访客”由不蒜子独立统计。X 为当前累计访客数，并非个人固定编号。两家服务口径不同，数据可能不一致。
+- 地图位置为近似地理位置，不能代表精确地址；VPN、代理和网络出口会影响定位。
+- 上线后开始收集数据，不追溯未接入时期的历史访客。
+- 浏览器拦截或统计服务不可达可能导致不显示或漏计。
 
-1. 在 https://clustrmaps.com/ 为 `https://catherine-qian.github.io/` 注册自己的地图组件。
-2. 选择二维 Map widget，从提供的 script 地址中复制 `d=` 后、下一个 `&` 前的网站 ID（不要使用别人网站的 ID）。
-3. 在 `_config.yml` 中填写：
+## 发布
 
-```yaml
-visitor_map:
-  enabled: true
-  clustrmaps_id: "填入自己的网站ID"
-```
+提交并推送源码后，等待 GitHub Pages 部署成功，再刷新线上主页。`sh run_server.sh` 仅启动本地预览。
 
-4. 构建并部署网站，检查页面底部 Visitors Around the World。若服务提供的嵌入方式发生变化，请以其最新代码为准，调整 `_includes/visitor-map.html`。
+## 关闭
 
-## 统计口径
-
-- 启用并上线后才开始收集，不能追溯未安装统计时的历史访问。
-- 访问次数、独立访客和真实人数不同，请以服务实际提供的指标与去重规则为准。
-- 地点是网络地址估算的近似地区，VPN、代理和运营商出口会影响位置。
-- 广告拦截或第三方服务不可达可能造成漏计。
-- 本组件会向第三方发起请求；公开页面已有简短服务与位置精度说明。
-
-## 文件位置
-
-- `_data/navigation.yml`：顶部导航顺序与链接。
-- `_pages/about.md`：对应固定锚点及页末地图 include。
-- `_includes/visitor-map.html`：地图组件与启用条件。
-- `_config.yml`：开关和网站 ID。
-
-原来正文中无效的 GA_MEASUREMENT_ID 占位代码已移除；主题的 Google Analytics 仅在实际配置 google_analytics_id 后加载。
+将 `visitor_map.enabled` 或 `visitor_counter.enabled` 分别设置为 `false`，重新构建并发布。
