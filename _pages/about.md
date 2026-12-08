@@ -68,17 +68,17 @@ My research interest mainly focuses on audio-visual fusion, includes speech proc
 <span class='anchor' id='-research-area'></span>
 
 # 📜 Research Areas
-<font color=black> 多模态大模型及其应用：</font>
+<font color=black> 具身智能与多模态感知：</font>
 <table style="border-collapse: collapse; border: none;">
   <tr style="border: none;">
-    <td style="border: none;"> <font color="#0b5394"> Speech Processing </font>: <BR>&nbsp;&nbsp; 
-      Speaker recognition and verification 说话人识别；Speech separation and extraction 语音分离；Key-word spotting 关键词检测；
-    Automatic Speech Recognition 语音识别</td>
-    <td style="border: none;"> <font color="#0b5394"> Computer Vision </font>: <BR>&nbsp;&nbsp; Face detection and recognition 人脸检测及识别; Lip reading 唇读；Gesture synthesis 姿态生成</td>
+    <td style="border: none;"> <font color="#0b5394"> Embodied and Multimodal Intelligence 具身与多模态智能 </font>: <BR>&nbsp;&nbsp; 
+      udio-visual active speaker detection 视听觉说话人活跃检测；Audio-visual fusion 视听觉融合；Interactive digital human 交互式数字人；Multi-modal human-robot interaction 多模态人机交互 </td>
+    <td style="border: none;"> <font color="#0b5394"> Speech Processing 语音处理 </font>: <BR>&nbsp;&nbsp; Speaker recognition and verification 说话人识别与验证；Target speaker extraction 目标说话人提取；Speech separation 语音分离；Text-to-speech synthesis 语音合成；Robust speech perception in complex acoustic scenes 复杂声场鲁棒语音感知 </td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none;"> <font color="#0b5394"> Multi-modal Processing </font>: <BR>&nbsp;&nbsp; Audio-visual active speaker detection 说话人活跃检测; Text-to-speech Synthesis 语音合成；Speaker Localization and Tracking 声源定位及追踪</td>
-    <td style="border: none;"> <font color="#0b5394"> Self-supervised Learning </font>: <BR>&nbsp;&nbsp; Self-supervised speech processing 自监督学习 </td>
+    <td style="border: none;"> <font color="#0b5394"> Spatial Perception 空间感知 </font>: <BR>&nbsp;&nbsp; Embodied auditory perception 具身听觉感知；Speaker localization and tracking 声源定位与追踪；Spatial audio perception 空间听觉感知
+    </td>
+    <td style="border: none;"> <font color="#0b5394"> Perception and Cognitive Interaction 感知与认知交互 </font>: <BR>&nbsp;&nbsp; Cross-modal intent understanding 跨模态意图理解；Adaptive human-agent interaction 自适应人智交互；Cognitive-aware audio perception 认知感知音频理解 </td>
   </tr>
 </table>
 
